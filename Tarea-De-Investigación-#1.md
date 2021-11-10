@@ -3,8 +3,6 @@
 ## Nombre : Pablo Picón
 ## Fecha: 10/11/2021
 
-Consulte sobre:
-
 # ¿Qué es un estilo arquitectónico?
 
 Un aspecto muy importante dentro de la arquitectura de software son los patrones como diseño de la arquitectura, esto lo complementa los estilos arquitectónicos. Los estilos favorecen a un tratamiento estructural, teoría, la investigación, que por otra parte los patrones van por el diseño, practica, proceso y código.
