@@ -18,7 +18,20 @@ Un «estilo» de arquitectura es un conjunto de decisiones de diseño arquitectu
 
 <a href="url"><img src="https://images.slideplayer.es/40/11164730/slides/slide_2.jpg" height="400" width="400" ></a>
 
-**2. Estilo basado en Servicios**
+**2. Estilo basado en Componentes**
+
+Una arquitectura basada en componentes describe una aproximación de ingeniería de software al diseño y desarrollo de un sistema. 
+Esta arquitectura se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas.
+
+El estilo de arquitectura basado en componentes tiene las siguientes características:
+
+• Es un estilo de diseño para aplicaciones compuestas de componentes individuales.
+
+• Pone énfasis en la descomposición del sistema en componentes lógicos o funcionales que tienen interfaces bien definidas.
+
+• Define una aproximación de diseño que usa componentes discretos, los que se comunican a través de interfaces que contienen métodos, eventos y propiedades.
+
+<a href="url"><img src="https://sites.google.com/site/lawebdelsoftware/_/rsrc/1468851142533/ingenieria-de-software-1/unidad-vi/PROCESOS%20GEMELOS2.png?height=269&width=420" height="400" width="400" ></a>
 
 **3. Estilo orientado a Servicios**
 
