@@ -16,26 +16,31 @@ Un «estilo» de arquitectura es un conjunto de decisiones de diseño arquitectu
 
 <a href="url"><img src="https://images.slideplayer.es/40/11164730/slides/slide_2.jpg" height="400" width="400" ></a>
 
-#  Estilo basado en Componentes
+#  Estilo basado en Servicios
 
-Una arquitectura basada en componentes describe una aproximación de ingeniería de software al diseño y desarrollo de un sistema. 
-Esta arquitectura se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas.
+Basado en servicios La arquitectura es un híbrido del estilo de arquitectura de microservicios y se considera uno de los estilos de arquitectura más pragmáticos, principalmente debido a su flexibilidad arquitectónica. Aunque la arquitectura basada en servicios es una arquitectura distribuida, no tiene el mismo nivel de complejidad y costo que otras arquitecturas distribuidas, como microservicios o arquitectura impulsada por eventos, lo que la convierte en una opción muy popular para muchas aplicaciones relacionadas con la empresa.
 
-El estilo de arquitectura basado en componentes tiene las siguientes características:
+## Topología
 
-• Es un estilo de diseño para aplicaciones compuestas de componentes individuales.
+La topología básica de la arquitectura basada en servicios sigue una estructura distribuida en capas macro que consta de una interfaz de usuario implementada por separado, servicios generales remotos implementados por separado y una base de datos monolítica.
 
-• Pone énfasis en la descomposición del sistema en componentes lógicos o funcionales que tienen interfaces bien definidas.
+Los servicios dentro de este estilo de arquitectura son típicamente "porciones de una
+aplicación" (generalmente llamadas servicios de dominio) que son independientes y se despliegan por separado. Los servicios se implementan normalmente de la misma manera que lo haría cualquier aplicación monolítica (como un archivo EAR, un archivo WAR o un ensamblado) y, como tal, no requieren contenedorización (aunque podría implementar un servicio de dominio en un contenedor como Docker).
 
-• Define una aproximación de diseño que usa componentes discretos, los que se comunican a través de interfaces que contienen métodos, eventos y propiedades.
-
-<a href="url"><img src="https://sites.google.com/site/lawebdelsoftware/_/rsrc/1468851142533/ingenieria-de-software-1/unidad-vi/PROCESOS%20GEMELOS2.png?height=269&width=420" height="400" width="400" ></a>
 
 # Estilo orientado a Servicios
 
 La arquitectura orientada a los servicios (SOA) se define como un tipo de diseño de software que logra reutilizar sus elementos gracias a las interfaces de servicios que se comunican mediante una red con un lenguaje común. Un servicio es una unidad autónoma de una o más funciones del software cuyo funcionalidad es realizar una tarea específica, como puede ser recuperar cierta información o ejecutar una operación. 
 
 Se puede decir que el SOA trata de integrar los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
+
+Algunos beneficios de la Arquitectura Orientada a Servicios son:
+
+* Aumento de la eficiencia en los procesos.
+* Amortización de la inversión realizada en sistemas.
+* Reducción de costes de mantenimiento.
+* Facilita la adaptación al cambio, con la integración con sistemas heredados.
+* Fomento de la innovación orientada al desarrollo de servicios, acordes con el dinamismo de mercado. Se modernizan los sistemas obsoletos por razones económicas, funcionales o técnicas.
 
 <a href="url"><img src="https://yamilpo.files.wordpress.com/2016/08/soa.png" height="400" width="400" ></a>
 
