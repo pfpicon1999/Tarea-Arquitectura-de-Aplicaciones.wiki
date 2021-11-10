@@ -1,7 +1,7 @@
-# Tarea de Investigación #1
-## Arquitectura de Aplicaciones
-### Nombre : Pablo Picón
-### Fecha: 10/11/2021
+
+# Arquitectura de Aplicaciones
+## Nombre : Pablo Picón
+## Fecha: 10/11/2021
 
 Consulte sobre:
 
